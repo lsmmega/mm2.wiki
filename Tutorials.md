@@ -3,4 +3,4 @@
 -delete red - lines
 +add green + lines
 ```
-- Improve sprites animation
+- [Improve sprites animation](https://github.com/lsmmega/mm2/wiki/Improve-sprites-animation)

@@ -92,3 +92,4 @@ MEMORY {
 	ROM0F: start = $C000, size = $4000, bank = $0F;
 }
 ```
+Then the left `unused` file removed be same.

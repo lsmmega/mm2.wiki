@@ -1,5 +1,5 @@
 Notice: 
-Please these steps before use any tutorials because all of unused data is used for unmodified correction.
+Please follow these steps before use any tutorials because all of unused data is used for unmodified correction.
 
 1.Search and remove all of `usused` files and delete `.INCLUDE "unused"` line in ASM files.
 

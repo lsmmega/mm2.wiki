@@ -9,7 +9,7 @@ Remove `unused_23f10.asm`.
 
 The first step search `unused_23f10.asm` files then remove it.
 
-The second step delete `.INCLUDE `unused_23f10.asm` line in ASM files.
+The second step delete `.INCLUDE .../unused_23f10.asm` line in ASM files.
 
 Remove [unused/unused_23f10.asm](https://github.com/lsmmega/mm2/blob/master/unused/unused_23f10.asm):
 ```diff

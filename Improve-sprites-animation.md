@@ -1,6 +1,6 @@
 Sprites animation is skipped while OAM is max usage. It causes animation be delayed and lose control, like bombeam trap and wily machine 2 fighting. This tutorial is used for improving sprites animation.
 
-Edit [home/sprites.asm](https://github.com/lsmmega/mm2/blob/master/home/sprites.asm)
+Edit [home/sprites.asm](https://github.com/lsmmega/mm2/blob/master/home/sprites.asm):
 ```diff
 _sprites:
 ...

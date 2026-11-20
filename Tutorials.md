@@ -6,3 +6,4 @@ Please follow [Before Tutorial](https://github.com/lsmmega/mm2/wiki/Before-Tutor
 +add green + lines
 ```
 - [Improve sprites animation](https://github.com/lsmmega/mm2/wiki/Improve-sprites-animation)
+- [Reduce Init Sprites CPU Cycles](https://github.com/lsmmega/mm2/wiki/Reduce-Init-Sprites-CPU-Cycles)
